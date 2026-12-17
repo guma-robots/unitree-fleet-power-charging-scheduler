@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-fleet-power-charging-scheduler"
+version = "1.0.0"
+description = "Zero-dependency Python fleet battery rotation, spare-pack sizing & 16A/32A single-circuit breaker anti-trip charging scheduler for Unitree Go2/R1/G1/B2."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "GUMA Robots Engineering", email = "opensource@lllrobots.com" }
+]
+keywords = ["unitree", "unitree-g1", "unitree-r1", "unitree-go2", "unitree-b2", "battery-management", "charging-scheduler", "fleet-ops", "robotics"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.scripts]
+unitree-fleet-charge = "unitree_fleet_charging.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

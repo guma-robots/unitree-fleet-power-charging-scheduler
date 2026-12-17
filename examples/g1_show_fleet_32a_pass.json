@@ -1,0 +1,11 @@
+{
+  "fleet_name": "g1_stage_show_6pack_32a_pass",
+  "platform_profile": "g1",
+  "fleet_size": 6,
+  "shift_hours": 6.0,
+  "line_voltage_v": 220.0,
+  "breaker_amps": 32.0,
+  "continuous_derate": 0.8,
+  "available_chargers": 8,
+  "provided_spare_packs": 8
+}

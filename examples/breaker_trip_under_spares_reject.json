@@ -1,0 +1,11 @@
+{
+  "fleet_name": "b2_110v_10a_breaker_trip_reject",
+  "platform_profile": "b2",
+  "fleet_size": 4,
+  "shift_hours": 8.0,
+  "line_voltage_v": 110.0,
+  "breaker_amps": 10.0,
+  "continuous_derate": 0.8,
+  "available_chargers": 2,
+  "provided_spare_packs": 1
+}
